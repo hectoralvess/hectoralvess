@@ -123,17 +123,4 @@
 
 <hr>
 
-<p align="center">
-  <strong>🚧 Novos projetos em desenvolvimento</strong>
-  <br>
-  Inteligência Artificial • Machine Learning • Back-end com Python
-</p>
 
-
----
-
-<p align="center">
-  <img src="./assets/neural-banner.svg"
-       width="100%"
-       alt="Neural Network Animation">
-</p>
