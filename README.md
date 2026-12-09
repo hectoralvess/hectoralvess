@@ -99,7 +99,7 @@
 ---
 
 
-<h2 align="left">🚀 PROJETOS</h2>
+<h2 align="left"> PROJETOS</h2>
 
 <h3 align="center">🧠 HectDocs | Chatbot RAG</h3>
 
