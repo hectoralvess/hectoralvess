@@ -98,21 +98,37 @@
 
 ---
 
-<h2 align="left"> PROJETOS</h2>
+
+<h2 align="left">🚀 PROJETOS</h2>
+
+<h3 align="center">🧠 HectDocs | Chatbot RAG</h3>
 
 <p align="center">
-  <strong>Projects in Development</strong>
+  Chatbot de Inteligência Artificial para análise de documentos PDF,
+  utilizando RAG, modelos de linguagem locais e busca semântica.
 </p>
 
 <p align="center">
-  Atualmente estou desenvolvendo meus conhecimentos em<br>
-  Inteligência Artificial, Machine Learning e Back-end com Python.<br>
-  Em breve, novos projetos estarão disponíveis por aqui!
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ollama-111111?style=flat-square"/>
+  <img src="https://img.shields.io/badge/ChromaDB-5B48E8?style=flat-square"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-00C2FF?style=flat-square&logo=github&logoColor=white" />
+  <a href="https://github.com/hectoralvess/HectDocs">
+    <img src="https://img.shields.io/badge/VER_PROJETO-00C2FF?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
+
+<hr>
+
+<p align="center">
+  <strong>🚧 Novos projetos em desenvolvimento</strong>
+  <br>
+  Inteligência Artificial • Machine Learning • Back-end com Python
+</p>
+
 
 ---
 
